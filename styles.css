@@ -544,3 +544,4 @@ a.stat:hover { rotate: 0deg; transform: translateY(-4px); }
 @media (max-width: 760px) { .works { grid-template-columns: repeat(2, 1fr); gap: 14px; } }
 .brand img.brand__icon { height: 34px; width: auto; margin-right: -2px; }
 @media (max-width: 560px) { .brand img.brand__icon { height: 28px; } }
+.brand img.brand__icon { border-radius: 9px; }

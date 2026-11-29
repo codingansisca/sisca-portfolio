@@ -1,8 +1,6 @@
 # TODO
 
 ## Opsional
-- [ ] **Logo brand Video editor**: semua brand selain OpenArt masih tampil sebagai teks. Kirim logonya kalau mau
-      (logo yang sudah ada teksnya → `logo`, ikon saja → `icon`, file di `assets/brands/`).
 - [ ] **Stats best-editing-4**: video baru diupload 29 Nov 2026, jadi kartu belum menampilkan angka.
       Isi `stats` di `js/content.js` setelah views-nya naik.
 - [ ] **Tanggal kerja VolU**: sekarang hanya "3 months".
