@@ -272,7 +272,8 @@
       const rot = ["-2deg", "1.5deg", "-1deg", "2deg", "0deg"];
       const set = (hidden) => `<ul class="marquee__set" ${hidden ? 'aria-hidden="true"' : ""}>${items.map((b, i) => `
         <li class="brand" style="--r:${rot[i % rot.length]}" ${!hidden && i >= g.brands.length ? 'aria-hidden="true"' : ""}>
-          ${b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy" />` : `<span class="brand__name">${esc(b.name)}</span>`}
+          ${b.logo ? `<img src="${esc(b.logo)}" alt="${esc(b.name)}" loading="lazy" />`
+            : `${b.icon ? `<img class="brand__icon" src="${esc(b.icon)}" alt="" loading="lazy" />` : ""}<span class="brand__name">${esc(b.name)}</span>`}
           ${b.tag ? `<span class="brand__tag ${b.tag === "UGC" ? "brand__tag--ugc" : ""}">${esc(b.tag)}</span>` : ""}
         </li>`).join("")}</ul>`;
       return `<div class="brandrow reveal in">

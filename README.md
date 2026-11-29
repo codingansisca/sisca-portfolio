@@ -41,3 +41,13 @@ Lalu buka http://localhost:5173. (Buka `index.html` langsung juga bisa, tapi lew
 
 Folder ini (tanpa `Videos/` dan `IMG_0184.JPEG`) bisa langsung di-upload ke Cloudflare Pages, Netlify (drag & drop), Vercel, atau GitHub Pages.
 Tidak ada proses build.
+
+## Gambar preview link
+
+`assets/og.jpg` (1200×630) muncul saat link dibagikan. Sumbernya `scripts/og.html`. Untuk render ulang (dengan server lokal jalan):
+
+```powershell
+& "C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe" --headless=new --hide-scrollbars --window-size=1200,630 --virtual-time-budget=6000 --screenshot="$PWD\og.png" http://localhost:5173/scripts/og.html
+```
+
+Lalu simpan `og.png` sebagai `assets/og.jpg`. WhatsApp menyimpan preview lama beberapa waktu; tambahkan `?v=2` di akhir link untuk memaksa preview baru.

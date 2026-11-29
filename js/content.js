@@ -66,25 +66,25 @@ window.SITE = {
       title: { en: "How IT students build a website in 5 minutes", id: "Rahasia anak IT bikin website 5 menit" },
     },
 
-    // ---------- Instagram (views need a logged-in account; add them from Insights) ----------
+    // ---------- Instagram (views from Sisca's Insights; likes and comments from the public post) ----------
     {
       video: "instagram-1", platform: "instagram", url: "https://www.instagram.com/reel/Ddgy2PYT7Yt/",
-      cats: ["instagram-top"], stats: { likes: 20581, comments: 8125 },
+      cats: ["instagram-top"], stats: { views: 482000, likes: 20581, comments: 8125 },
       title: { en: "Kids + YouTube Shorts = easy money?", id: "Bocil + YT Short, cuan sih" },
     },
     {
       video: "instagram-2", platform: "instagram", url: "https://www.instagram.com/reel/DZtt7YKzzTI/",
-      cats: ["instagram-top"], stats: { likes: 8973, comments: 2695 },
+      cats: ["instagram-top"], stats: { views: 206000, likes: 8973, comments: 2695 },
       title: { en: "You might not need to pay for Claude after this", id: "Udah ga perlu bayar Claude lagi setelah tau ini" },
     },
     {
       video: "instagram-3", platform: "instagram", url: "https://www.instagram.com/reel/DbyXyq0Tg_-/",
-      cats: ["instagram-top"], stats: { likes: 2827, comments: 748 },
+      cats: ["instagram-top"], stats: { views: 112000, likes: 2827, comments: 748 },
       title: { en: "Claude can now fix your CV so HR won't say no", id: "Claude sekarang bisa benerin CV lo biar ga ditolak HRD" },
     },
     {
       video: "instagram-4", platform: "instagram", url: "https://www.instagram.com/reel/DbvGh_RzIs2/",
-      cats: ["instagram-top"], stats: { likes: 1584, comments: 382 },
+      cats: ["instagram-top"], stats: { views: 102000, likes: 1584, comments: 382 },
       title: { en: "Did Claude just replace Power BI and Tableau?", id: "Claude baru aja ngilangin kebutuhan Power BI dan Tableau?!" },
     },
 
@@ -130,8 +130,9 @@ window.SITE = {
       title: { en: "Download TikTok videos in HD, no watermark", id: "Cara download video TikTok tanpa watermark, kualitas HD" },
     },
     {
-      // Link coming once it's uploaded: add platform, url and stats then.
-      video: "best-editing-4", cats: ["best-edit"],
+      // Posted 29 Nov 2026: stats left out until the numbers settle.
+      video: "best-editing-4", platform: "tiktok", url: "https://www.tiktok.com/@studywithsisca/video/7713573182287924498",
+      cats: ["best-edit"],
       title: { en: "This free AI hunts for security holes", id: "AI gratis ini cari celah keamanan" },
     },
 
@@ -159,17 +160,21 @@ window.SITE = {
     { video: "essos", cats: ["editor"], brand: "Essos", kind: "editor" },
   ],
 
-  /* Brands. `logo` points to a file in assets/brands/. Without a logo the name shows as a sticker. */
+  /*
+   * Brands, files in assets/brands/:
+   *   logo: a full logo that already contains the brand name (shown alone)
+   *   icon: a symbol only (shown next to the brand name as text)
+   *   neither: the name shows as a text sticker
+   */
   brandGroups: [
     {
       title: { en: "Brand partnerships", id: "Kerja sama brand" },
       brands: [
         { name: "Blackbox AI", logo: "assets/brands/blackbox-ai.webp", tag: "UGC" },
-        { name: "Dola", tag: "Endorsement" },
-        { name: "Axioo", tag: "Endorsement" },
+        { name: "Dola", icon: "assets/brands/dola-icon.webp", tag: "Endorsement" },
+        { name: "Axioo", icon: "assets/brands/axioo-icon.webp", tag: "Endorsement" },
         { name: "Belajarlagi", logo: "assets/brands/belajarlagi.webp", tag: "Endorsement" },
-        { name: "TikTokio", tag: "Endorsement" },
-        { name: "Picsart", logo: "assets/brands/picsart.webp", tag: "UGC" },
+        { name: "TikTokio", logo: "assets/brands/tiktokio.webp", tag: "Endorsement" },
       ],
     },
     {
@@ -196,9 +201,6 @@ window.SITE = {
         { name: "Candle" },
         { name: "Cupie" },
         { name: "Essos" },
-        // No video yet: keep only if Sisca finds one.
-        { name: "Polymarket" },
-        { name: "Fomo" },
       ],
     },
   ],

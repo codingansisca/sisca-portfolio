@@ -1,19 +1,20 @@
 # TODO
 
-## Menunggu dari Sisca
-- [ ] **Link "best-editing-4"** (AI gratis ini cari celah keamanan): setelah diupload, isi `platform`, `url`, dan `stats` di `js/content.js`.
-- [ ] **Views Instagram**: Instagram cuma kasih likes & komen tanpa login. Ambil views 4 reels dari Insights lalu isi `views` di `stats`.
-- [ ] **Logo brand** yang masih tampil sebagai teks: Dola, Axioo, TikTokio, dan semua brand "Videos I've edited for" kecuali OpenArt.
-      Taruh file di `assets/brands/` (PNG/WebP/SVG, latar transparan) lalu isi `logo`.
-- [ ] **Brand tanpa video**: Polymarket dan Fomo masih ada di marquee "Videos I've edited for" tapi belum ada videonya. Cari videonya, atau hapus dari `brandGroups`.
-- [ ] **Picsart** di "Brand partnerships" (UGC) belum terkonfirmasi dari konten Sisca. Hapus kalau tidak benar.
-- [ ] **Cek brand endorse-5**: dari hashtag `#tiktokio` aku tulis brand-nya "TikTokio". Benarkan kalau namanya beda.
+## Opsional
+- [ ] **Logo brand Video editor**: semua brand selain OpenArt masih tampil sebagai teks. Kirim logonya kalau mau
+      (logo yang sudah ada teksnya → `logo`, ikon saja → `icon`, file di `assets/brands/`).
+- [ ] **Stats best-editing-4**: video baru diupload 29 Nov 2026, jadi kartu belum menampilkan angka.
+      Isi `stats` di `js/content.js` setelah views-nya naik.
+- [ ] **Tanggal kerja VolU**: sekarang hanya "3 months".
+- [ ] **Background foto hero** belum dihapus (pakai latar studio asli).
+- [ ] **Link kedua** `studywithsisca.vercel.app` masih aktif (situs yang sama). Hapus di Vercel → Settings → Domains kalau tidak perlu.
 
-## Sebelum online
-- [ ] Jangan ikut upload folder `Videos/` (video asli, 1.3 GB) dan `IMG_0184.JPEG`. Yang dipakai website hanya `assets/`.
-- [ ] Gambar OG (preview saat link dibagikan) dan domain.
+## Rutin
+- Angka statistik dan video per Nov 2026 (`dataUpdated` di `js/content.js`). Perbarui sesekali.
+- Gambar preview link: `assets/og.jpg`, dibuat dari `scripts/og.html`. Kalau angka followers berubah, ubah di `og.html` lalu render ulang
+  (lihat README).
 
-## Catatan data
-- Angka statistik dan video dibaca 29 Nov 2026 (TikTok & YouTube dari halaman publik, Instagram dari embed publik).
-  Ubah `dataUpdated` di `js/content.js` setiap kali angkanya diperbarui.
-- Durasi VolU "3 months" tanpa tanggal. Tambahkan bulan/tahun kalau mau.
+## Online
+- Live: https://sansiscaelisa.vercel.app (Vercel, proyek `sansiscaelisa`, akun codingansisca).
+- Kode: https://github.com/codingansisca/sisca-portfolio. Setiap push ke `main` otomatis online.
+- Jangan commit `Videos/` dan `IMG_0184.JPEG` (sudah di `.gitignore`).

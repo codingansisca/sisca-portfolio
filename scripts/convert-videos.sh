@@ -10,7 +10,7 @@ SRC="$ROOT/Videos"
 OUT="$ROOT/assets/videos"
 POS="$ROOT/assets/posters"
 mkdir -p "$OUT" "$POS"
-for f in "$SRC"/*; do
+for f in "$SRC"/*.{mp4,MP4,mov,MOV,m4v,webm}; do
   [ -f "$f" ] || continue
   name=$(basename "$f")
   slug=$(echo "${name%.*}" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9]\+/-/g; s/^-//; s/-$//')
